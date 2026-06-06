@@ -1180,7 +1180,7 @@
     const cal = $('#calendarGrid');
     const days = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
     days.forEach(d => { const el = document.createElement('div'); el.className='day muted'; el.textContent=d; cal.appendChild(el); });
-    const blanks = 1; // June 2027 starts on Tuesday? placeholder styling only
+    const blanks = 2; // June 2027 starts on Tuesday? placeholder styling only
     for(let i=0;i<blanks;i++){ const b=document.createElement('div'); b.className='day muted'; b.textContent=''; cal.appendChild(b); }
     for(let d=1; d<=30; d++){
       const el = document.createElement('div');
